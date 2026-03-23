@@ -1,0 +1,13 @@
+.DS_Store
+**/.DS_Store
+
+.venv/
+**/.venv/
+
+output_files/
+**/output_files/
+
+*.mp4
+*.tar.gz
+*.ipynb
+*.xlsx

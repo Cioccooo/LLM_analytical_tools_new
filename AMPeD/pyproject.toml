@@ -1,0 +1,28 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "amped"
+version = "1.0.3"
+authors = [
+    { name="Vlad Mashkautsan", email="vladislav.mashkautsan.ext@imec.be" },
+    { name="Diksha Moolchandani", email="diksha.moolchandani@imec.be" },
+    { name="Joyjit Kundu", email="joyjit.kundu@imec.be" },
+    { name="Frederik Ruelens", email="frederik.ruelens@imec.be" },
+    { name="Peter Vrancx", email="peter.vrancx@imec.be" },
+    { name="Timon Evenblij", email="timon.evenblij@imec.be" },
+    { name="Manu Perumkunnil", email="manu.perumkunnil@imec.be" },
+]
+description = "An Analytical Model for Performance in Distributed Training of Transformers"
+readme = "README.md"
+requires-python = ">=3.11"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[project.urls]
+"Homepage" = "https://github.com/CSA-infra/AMPeD"
+"Bug Tracker" = "https://github.com/CSA-infra/AMPeD/issues"

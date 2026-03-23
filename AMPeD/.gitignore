@@ -1,0 +1,8 @@
+.idea
+__pycache__
+dist
+ignore
+amped/figures
+amped/output_files
+figures
+output_files
